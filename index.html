@@ -44,6 +44,11 @@ h1 { font-family: P2P, monospace; color: var(--orange); font-size: clamp(20px, 6
   padding: 12px 14px; border: 3px solid var(--ink); }
 .kit { display: flex; gap: 14px; align-items: center; margin: 28px 0 8px; }
 .kit img { width: 72px; height: 72px; image-rendering: pixelated; border: 3px solid var(--ink); background: var(--sky2); }
+.reels { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 4px 16px 14px; margin: 0 -16px; scroll-padding-left: 16px; }
+.reels figure { flex: 0 0 62%; max-width: 260px; margin: 0; scroll-snap-align: start; }
+.reels video { width: 100%; aspect-ratio: 9 / 16; display: block; background: var(--ink); border: 4px solid var(--ink); box-shadow: 5px 5px 0 var(--ink); }
+.reels figcaption { font-size: 14px; margin-top: 10px; }
+h2.sec { font-family: P2P, monospace; font-size: 15px; color: var(--orange); text-shadow: 2px 2px 0 var(--ink); margin: 30px 0 12px; line-height: 1.5; }
 footer { text-align: center; font-size: 13px; color: #5a6988; padding: 18px 16px 34px; border-top: 4px dashed #e8c9b8; }
 footer a { color: inherit; }
 </style>
@@ -74,6 +79,13 @@ footer a { color: inherit; }
     </ol>
   </div>
 
+  <h2 class="sec">WATCH KIT</h2>
+  <div class="reels">
+    <figure><video src="reels/meet-kit.mp4" poster="reels/meet-kit.jpg" controls playsinline preload="none"></video><figcaption>Meet Kit (and Coach Shell)</figcaption></figure>
+    <figure><video src="reels/the-4x4.mp4" poster="reels/the-4x4.jpg" controls playsinline preload="none"></video><figcaption>The 4×4: one session, +7% VO2 max</figcaption></figure>
+    <figure><video src="reels/lift-heavy.mp4" poster="reels/lift-heavy.jpg" controls playsinline preload="none"></video><figcaption>Lift heavy, run faster</figcaption></figure>
+  </div>
+
   <div class="kit">
     <img src="assets/kit-192.png" alt="Kit the fox" width="72" height="72">
     <p style="margin:0">Kit posts every week of the quest: the wins, the walk breaks, and the hills. Coach Shell (40 marathons, never in a hurry) keeps him slow.</p>
@@ -85,8 +97,7 @@ footer a { color: inherit; }
   </div>
 </main>
 <footer>
-  Made with AI (voice and pixel art). Not medical advice: if you have a health condition, check with your doctor before starting.<br>
-  The plan's thinking draws on running research and on coaches David and Megan Roche (Some Work, All Play).<br>
+  Not medical advice: if you have a health condition, check with your doctor before starting.<br>
   Pixel font: Press Start 2P (SIL Open Font License).
 </footer>
 </body>
